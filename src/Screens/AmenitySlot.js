@@ -143,7 +143,7 @@ export const AmenitySlot = () => {
       <div className="slot-status">
         {day.available ? (
           <span className="status-text success">
-            Available<span className="day-remaining"> · {day.remaining} remaining</span>
+            Available
           </span>
         ) : (
           <span className="status-text error">
